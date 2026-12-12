@@ -101,7 +101,7 @@ export default function PetAddModal({ title, message, onCancel, setPets }) {
                 name="species"
                 defaultValue=""
                 required
-                onClick={handleChange}
+                onChange={handleChange}
               >
                 <option value="" disabled>
                   {" "}
