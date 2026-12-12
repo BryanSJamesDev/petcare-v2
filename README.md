@@ -18,7 +18,7 @@ https://johnguerra.co/classes/webDevelopment_online_fall_2026/
 ## Public Deployment
 
 **Hosting Platform:** Render  
-**Live Application:** [PetCare]()
+**Live Application:** [PetCare](https://petcare-v2.onrender.com)
 
 ## Versioning
 
@@ -375,7 +375,7 @@ npm run build
 - **Frontend:** React with Vite
 - **Backend:** Node.js with Express
 - **Database:** MongoDB
-- **Live application:** [PetCare]()
+- **Live application:** [PetCare](https://petcare-v2.onrender.com)
 - **Deployment configuration:** Managed by Joseph Sikowitz.
 
 ## Generative AI Usage
