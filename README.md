@@ -18,7 +18,7 @@ https://johnguerra.co/classes/webDevelopment_online_fall_2026/
 ## Public Deployment
 
 **Hosting Platform:** Render  
-**Live Application:** [PetCare](https://petcare-g4f7.onrender.com/)
+**Live Application:** [PetCare]()
 
 ## Versioning
 
@@ -67,12 +67,12 @@ Two usability studies were conducted between the original version of the PetCare
 
 ## Demo and Presentation Video
 
-**PetCare Demo Video:** [Watch Demo Video](https://youtu.be/GUTy0VvjnIA)  
-**PetCare Presentation Video:** [Watch Presentation Video](https://youtu.be/qswl08NvcC8)
+**PetCare Demo Video:** [Watch Demo Video](https://youtu.be/8BgWtyoWVrY)  
+**PetCare Presentation Video:** [Watch Presentation Video](https://youtu.be/v23m7hGt-NY)
 
 ## Presentation Slides
 
-**Presentation Slides:** [View PetCare Presentation Slides](https://docs.google.com/presentation/d/1JJGz8EOYFUfjsnPHrAnJGrLH01ejaMYFDkn7NpUibws/edit?usp=sharing)
+**Presentation Slides:** [View PetCare Presentation Slides](https://docs.google.com/presentation/d/18_08pgKW8zVYavcA6zIvavIpP1N9QyBwBH-CPAnLgS4/edit?usp=sharing)
 
 ## Project Objective
 
@@ -309,7 +309,7 @@ The design document identifies these items as outside the approved scope:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/joseph-sikowitz/petcare.git
+git clone https://github.com/joseph-sikowitz/petcare-v2.git
 ```
 
 ### 2. Enter the Project Directory
@@ -375,7 +375,7 @@ npm run build
 - **Frontend:** React with Vite
 - **Backend:** Node.js with Express
 - **Database:** MongoDB
-- **Live application:** [PetCare](https://petcare-g4f7.onrender.com/)
+- **Live application:** [PetCare]()
 - **Deployment configuration:** Managed by Joseph Sikowitz.
 
 ## Generative AI Usage
