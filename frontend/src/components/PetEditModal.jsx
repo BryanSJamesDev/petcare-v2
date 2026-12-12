@@ -108,7 +108,7 @@ export default function PetEditModal({
                 name="species"
                 defaultValue=""
                 required
-                onClick={handleChange}
+                onChange={handleChange}
               >
                 <option value="" disabled>
                   {" "}
