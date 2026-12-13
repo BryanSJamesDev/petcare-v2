@@ -67,7 +67,7 @@ Two usability studies were conducted between the original version of the PetCare
 
 ## Demo and Presentation Video
 
-**PetCare Demo Video:** [Watch Demo Video](https://youtu.be/8BgWtyoWVrY)  
+**PetCare Demo Video:** [Watch Demo Video](https://youtu.be/ZAlKl6KMpfE)  
 **PetCare Presentation Video:** [Watch Presentation Video](https://youtu.be/v23m7hGt-NY)
 
 ## Presentation Slides
